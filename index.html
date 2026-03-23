@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Онлайн‑чат</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="nickname-setup" id="nicknameSetup">
+            <h2>Введите ник:</h2>
+            <input type="text" id="nicknameInput" placeholder="Ваш ник">
+            <button onclick="setNickname()">Войти в чат</button>
+        </div>
+
+        <div class="chat-area" id="chatArea" style="display: none;">
+            <div class="messages" id="messages"></div>
+            <div class="input-area">
+                <input type="text" id="messageInput" placeholder="Введите сообщение...">
+                <div class="file-upload">
+                    <input type="file" id="fileInput">
+                    <label for="fileInput">📎</label>
+                </div>
+                <button onclick="sendMessage()">Отправить</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
